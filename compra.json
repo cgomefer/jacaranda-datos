@@ -1,5 +1,5 @@
 {
- "verificado": "2026-11-19",
+ "verificado": "2026-12-03",
  "fuentes": {
   "bbva": {
    "nombre": "BBVA Inmuebles",
@@ -45,7 +45,7 @@
    "pos": false,
    "nota": "Precio especial sujeto a revisión y autorización",
    "folio": "20257",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22367",
@@ -64,7 +64,7 @@
    "venta": "cesion",
    "pos": false,
    "folio": "22367",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22382",
@@ -83,7 +83,7 @@
    "venta": "cesion",
    "pos": false,
    "folio": "22382",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22457",
@@ -102,7 +102,7 @@
    "venta": "normal",
    "pos": true,
    "folio": "22457",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22535",
@@ -121,7 +121,7 @@
    "venta": "cesion",
    "pos": false,
    "folio": "22535",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22551",
@@ -141,7 +141,7 @@
    "venta": "cesion",
    "pos": false,
    "folio": "22551",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22607",
@@ -160,7 +160,7 @@
    "venta": "cesion",
    "pos": false,
    "folio": "22607",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22617",
@@ -180,7 +180,7 @@
    "venta": "cesion",
    "pos": false,
    "folio": "22617",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22693",
@@ -199,7 +199,7 @@
    "venta": "cesion",
    "pos": false,
    "folio": "22693",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22736",
@@ -219,7 +219,7 @@
    "venta": "cesion",
    "pos": true,
    "folio": "22736",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22737",
@@ -239,7 +239,7 @@
    "pos": true,
    "nota": "Precio en actualización",
    "folio": "22737",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22738",
@@ -258,7 +258,7 @@
    "venta": "cesion",
    "pos": false,
    "folio": "22738",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22739",
@@ -277,7 +277,7 @@
    "venta": "cesion",
    "pos": false,
    "folio": "22739",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22529",
@@ -296,7 +296,7 @@
    "venta": "cesion",
    "pos": true,
    "folio": "22529",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22532",
@@ -315,7 +315,7 @@
    "venta": "cesion",
    "pos": false,
    "folio": "22532",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22588",
@@ -335,7 +335,7 @@
    "pos": false,
    "nota": "Precio en actualización",
    "folio": "22588",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22723",
@@ -355,7 +355,7 @@
    "pos": false,
    "nota": "Precio en actualización",
    "folio": "22723",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-22666",
@@ -374,7 +374,7 @@
    "venta": "normal",
    "pos": true,
    "folio": "22666",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "hsbc-19280",
@@ -394,7 +394,7 @@
    "pos": false,
    "nota": "Precio especial sujeto a revisión y autorización",
    "folio": "19280",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "bbva-539605",
@@ -415,28 +415,7 @@
    "pago": "Crédito o contado",
    "folio": "539605",
    "url": "https://www.bbvainmuebles.mx/inmuebles/jorge-jimenez-cantu-ixtapaluca-estado-de-mexico/",
-   "visto": "2026-11-19"
-  },
-  {
-   "id": "bbva-539130",
-   "src": "bbva",
-   "tipo": "Casa",
-   "colonia": "San Martin Xico Nuevo",
-   "alc": "Chalco",
-   "edo": "Edomex",
-   "r": 3,
-   "b": null,
-   "e": 3,
-   "m2c": 171.78,
-   "m2t": null,
-   "p": 3599000,
-   "lista": 3959000,
-   "venta": "directa",
-   "pos": null,
-   "pago": "Crédito o contado",
-   "folio": "539130",
-   "url": "https://www.bbvainmuebles.mx/inmuebles/san-martin-xico-nuevo-chalco-estado-de-mexico/",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "bbva-538109",
@@ -450,14 +429,14 @@
    "e": 2,
    "m2c": 384.0,
    "m2t": null,
-   "p": 14236650,
-   "lista": 18424000,
+   "p": 18424000,
+   "lista": null,
    "venta": "directa",
    "pos": null,
    "pago": "Crédito o contado",
    "folio": "538109",
    "url": "https://www.bbvainmuebles.mx/inmuebles/lomas-anahuac-huixquilucan-estado-de-mexico/",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "bbva-538650",
@@ -471,56 +450,14 @@
    "e": 1,
    "m2c": 75.05,
    "m2t": null,
-   "p": 2375200,
-   "lista": 3266000,
+   "p": 2881000,
+   "lista": null,
    "venta": "directa",
    "pos": null,
    "pago": "Crédito o contado",
    "folio": "538650",
    "url": "https://www.bbvainmuebles.mx/inmuebles/colinas-del-lago-cuautitlan-izcalli-estado-de-mexico/",
-   "visto": "2026-11-19"
-  },
-  {
-   "id": "bbva-536664",
-   "src": "bbva",
-   "tipo": "Casa",
-   "colonia": "Ex-hacienda Santa Ines",
-   "alc": "Nextlalpan",
-   "edo": "Edomex",
-   "r": 3,
-   "b": null,
-   "e": 1,
-   "m2c": 120.05,
-   "m2t": null,
-   "p": 1650000,
-   "lista": 2233000,
-   "venta": "directa",
-   "pos": null,
-   "pago": "Crédito o contado",
-   "folio": "536664",
-   "url": "https://www.bbvainmuebles.mx/inmuebles/ex-hacienda-santa-ines-nextlalpan-estado-de-mexico-3/",
-   "visto": "2026-11-19"
-  },
-  {
-   "id": "bbva-540820",
-   "src": "bbva",
-   "tipo": "Casa",
-   "colonia": "San Ángel Inn",
-   "alc": "Álvaro Obregón",
-   "edo": "CDMX",
-   "r": 3,
-   "b": 1.5,
-   "e": 4,
-   "m2c": 316.58,
-   "m2t": 462,
-   "p": 20026000,
-   "lista": 25916000,
-   "venta": "directa",
-   "pos": null,
-   "pago": "Contado",
-   "folio": "540820",
-   "url": "https://www.bbvainmuebles.mx/inmuebles/san-angel-inn-alvaro-obregon-ciudad-de-mexico/",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "bbva-537424",
@@ -534,98 +471,14 @@
    "e": 2,
    "m2c": 106.1,
    "m2t": null,
-   "p": 3414000,
-   "lista": null,
+   "p": 2800000,
+   "lista": 3414000,
    "venta": "directa",
    "pos": null,
    "pago": "Crédito o contado",
    "folio": "537424",
    "url": "https://www.bbvainmuebles.mx/inmuebles/las-americas-ecatepec-de-morelos-estado-de-mexico/",
-   "visto": "2026-11-19"
-  },
-  {
-   "id": "bbva-536993",
-   "src": "bbva",
-   "tipo": "Casa",
-   "colonia": "San Lorenzo Chimalpa",
-   "alc": "Chalco",
-   "edo": "Edomex",
-   "r": 3,
-   "b": null,
-   "e": 3,
-   "m2c": 171.78,
-   "m2t": null,
-   "p": 2882310,
-   "lista": 3644000,
-   "venta": "directa",
-   "pos": null,
-   "pago": "Crédito o contado",
-   "folio": "536993",
-   "url": "https://www.bbvainmuebles.mx/inmuebles/san-lorenzo-chimalpa-chalco-estado-de-mexico/",
-   "visto": "2026-11-19"
-  },
-  {
-   "id": "bbva-538103",
-   "src": "bbva",
-   "tipo": "Casa",
-   "colonia": "Condado de Sayavedra",
-   "alc": "Atizapán de Zaragoza",
-   "edo": "Edomex",
-   "r": 4,
-   "b": null,
-   "e": 4,
-   "m2c": 447.84,
-   "m2t": null,
-   "p": 13000000,
-   "lista": 16848000,
-   "venta": "directa",
-   "pos": null,
-   "pago": "Crédito o contado",
-   "folio": "538103",
-   "url": "https://www.bbvainmuebles.mx/inmuebles/condado-de-sayavedra-atizapan-de-zaragoza-estado-de-mexico/",
-   "visto": "2026-11-19"
-  },
-  {
-   "id": "bbva-539355",
-   "src": "bbva",
-   "tipo": "Departamento",
-   "colonia": "San Francisco Coacalco (seccion Hacienda)",
-   "alc": "Coacalco",
-   "edo": "Edomex",
-   "r": 3,
-   "b": null,
-   "e": 1,
-   "m2c": 87.24,
-   "m2t": null,
-   "p": 3429000,
-   "lista": 3772000,
-   "venta": "directa",
-   "pos": null,
-   "pago": "Contado",
-   "folio": "539355",
-   "url": "https://www.bbvainmuebles.mx/inmuebles/san-francisco-coacalco-seccion-hacienda-coacalco-de-berriozabal-estado-de-mexico/",
-   "visto": "2026-11-19"
-  },
-  {
-   "id": "bbva-539310",
-   "src": "bbva",
-   "tipo": "Casa",
-   "colonia": "Hacienda del Parque 2a Seccion",
-   "alc": "Cuautitlán Izcalli",
-   "edo": "Edomex",
-   "r": 2,
-   "b": null,
-   "e": 1,
-   "m2c": 100.3,
-   "m2t": null,
-   "p": 3134000,
-   "lista": 3447000,
-   "venta": "directa",
-   "pos": null,
-   "pago": "Crédito o contado",
-   "folio": "539310",
-   "url": "https://www.bbvainmuebles.mx/inmuebles/hacienda-del-parque-2a-seccion-cuautitlan-izcalli-estado-de-mexico/",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "bbva-535714",
@@ -646,28 +499,7 @@
    "pago": "Crédito o contado",
    "folio": "535714",
    "url": "https://www.bbvainmuebles.mx/inmuebles/ex-hacienda-santa-ines-nextlalpan-estado-de-mexico/",
-   "visto": "2026-11-19"
-  },
-  {
-   "id": "bbva-538885",
-   "src": "bbva",
-   "tipo": "Casa",
-   "colonia": "Ciudad Cuauhtemoc Seccion Chiconautla 3000",
-   "alc": "Ecatepec",
-   "edo": "Edomex",
-   "r": 4,
-   "b": null,
-   "e": 1,
-   "m2c": 96.61,
-   "m2t": null,
-   "p": 796450,
-   "lista": 1031000,
-   "venta": "directa",
-   "pos": null,
-   "pago": "Crédito o contado",
-   "folio": "538885",
-   "url": "https://www.bbvainmuebles.mx/inmuebles/ciudad-cuauhtemoc-seccion-chiconautla-3000-ecatepec-de-morelos-estado-de-mexico/",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "bbva-540947",
@@ -688,7 +520,7 @@
    "pago": "Contado",
    "folio": "540947",
    "url": "https://www.bbvainmuebles.mx/inmuebles/vasco-de-quiroga-gustavo-a-madero-ciudad-de-mexico/",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "bbva-537745",
@@ -702,14 +534,14 @@
    "e": 1,
    "m2c": 274.68,
    "m2t": 171.98,
-   "p": 10374000,
-   "lista": 11883000,
+   "p": 11883000,
+   "lista": null,
    "venta": "directa",
    "pos": null,
    "pago": "Crédito o contado",
    "folio": "537745",
    "url": "https://www.bbvainmuebles.mx/inmuebles/lomas-de-san-angel-inn-alvaro-obregon-ciudad-de-mexico/",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "bbva-540833",
@@ -730,28 +562,7 @@
    "pago": "Contado",
    "folio": "540833",
    "url": "https://www.bbvainmuebles.mx/inmuebles/san-francisco-coacalco-seccion-heroes-coacalco-de-berriozabal-estado-de-mexico-2/",
-   "visto": "2026-11-19"
-  },
-  {
-   "id": "bbva-539624",
-   "src": "bbva",
-   "tipo": "Departamento",
-   "colonia": "Tlalnepantla de Baz",
-   "alc": "Tlalnepantla",
-   "edo": "Edomex",
-   "r": 3,
-   "b": null,
-   "e": 0,
-   "m2c": 70.7,
-   "m2t": null,
-   "p": 2072000,
-   "lista": 2279000,
-   "venta": "directa",
-   "pos": null,
-   "pago": "Contado",
-   "folio": "539624",
-   "url": "https://www.bbvainmuebles.mx/inmuebles/tlalnepantla-de-baz-tlalnepantla-de-baz-estado-de-mexico/",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "bbva-540594",
@@ -772,7 +583,7 @@
    "pago": "Contado",
    "folio": "540594",
    "url": "https://www.bbvainmuebles.mx/inmuebles/conjunto-urbano-residencial-iztac-chalco-estado-de-mexico/",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "bbva-535166",
@@ -793,7 +604,7 @@
    "pago": "Crédito o contado",
    "folio": "535166",
    "url": "https://www.bbvainmuebles.mx/inmuebles/lomas-de-puerta-grande-alvaro-obregon-ciudad-de-mexico/",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "bbva-538046",
@@ -807,14 +618,14 @@
    "e": 2,
    "m2c": 448.64,
    "m2t": null,
-   "p": 14319950,
-   "lista": 18532000,
+   "p": 18532000,
+   "lista": null,
    "venta": "directa",
    "pos": null,
    "pago": "Crédito o contado",
    "folio": "538046",
    "url": "https://www.bbvainmuebles.mx/inmuebles/lomas-de-la-herradura-huixquilucan-estado-de-mexico/",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "bbva-538898",
@@ -828,14 +639,14 @@
    "e": 1,
    "m2c": 74.89,
    "m2t": null,
-   "p": 1070000,
-   "lista": 1294000,
+   "p": 1294000,
+   "lista": null,
    "venta": "directa",
    "pos": null,
    "pago": "Crédito o contado",
    "folio": "538898",
    "url": "https://www.bbvainmuebles.mx/inmuebles/paseos-del-valle-nextlalpan-estado-de-mexico/",
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "bbva-539984",
@@ -856,28 +667,7 @@
    "pago": "Crédito o contado",
    "folio": "539984",
    "url": "https://www.bbvainmuebles.mx/inmuebles/san-francisco-coacalco-seccion-hacienda-coacalco-de-berriozabal-estado-de-mexico-2/",
-   "visto": "2026-11-19"
-  },
-  {
-   "id": "bbva-536643",
-   "src": "bbva",
-   "tipo": "Casa",
-   "colonia": "Ex-hacienda Santa Ines",
-   "alc": "Nextlalpan",
-   "edo": "Edomex",
-   "r": 3,
-   "b": null,
-   "e": 1,
-   "m2c": 121.52,
-   "m2t": null,
-   "p": 1650000,
-   "lista": 2091000,
-   "venta": "directa",
-   "pos": null,
-   "pago": "Crédito o contado",
-   "folio": "536643",
-   "url": "https://www.bbvainmuebles.mx/inmuebles/ex-hacienda-santa-ines-nextlalpan-estado-de-mexico-2/",
-   "visto": "2026-11-17"
+   "visto": "2026-12-03"
   },
   {
    "id": "bbva-538091",
@@ -891,15 +681,15 @@
    "e": 1,
    "m2c": 81.89,
    "m2t": 76.78,
-   "p": 2480000,
-   "lista": 2947000,
+   "p": 2947000,
+   "lista": null,
    "venta": "directa",
    "pos": null,
    "pago": "Crédito o contado",
    "folio": "538091",
    "url": "https://www.bbvainmuebles.mx/inmuebles/colinas-de-san-jose-tlalnepantla-de-baz-estado-de-mexico/",
    "nota": null,
-   "visto": "2026-11-19"
+   "visto": "2026-12-03"
   },
   {
    "id": "banorte-1-030-68170",
