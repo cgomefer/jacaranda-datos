@@ -1,5 +1,5 @@
 {
- "verificado": "2026-12-10",
+ "verificado": "2026-12-11",
  "fuentes": {
   "bbva": {
    "nombre": "BBVA Inmuebles",
@@ -404,10 +404,10 @@
    "alc": "Ixtapaluca",
    "edo": "Edomex",
    "r": 4,
-   "b": null,
+   "b": 3,
    "e": 2,
    "m2c": 452.36,
-   "m2t": null,
+   "m2t": 376,
    "p": 3750000,
    "lista": null,
    "venta": "directa",
@@ -425,10 +425,10 @@
    "alc": "Huixquilucan",
    "edo": "Edomex",
    "r": 3,
-   "b": null,
+   "b": 4.5,
    "e": 2,
    "m2c": 384.0,
-   "m2t": null,
+   "m2t": 571.99,
    "p": 18424000,
    "lista": null,
    "venta": "directa",
@@ -436,7 +436,7 @@
    "pago": "Crédito o contado",
    "folio": "538109",
    "url": "https://www.bbvainmuebles.mx/inmuebles/lomas-anahuac-huixquilucan-estado-de-mexico/",
-   "visto": "2026-12-09"
+   "visto": "2026-12-11"
   },
   {
    "id": "bbva-538650",
@@ -467,10 +467,10 @@
    "alc": "Ecatepec",
    "edo": "Edomex",
    "r": 3,
-   "b": null,
+   "b": 2,
    "e": 2,
    "m2c": 106.1,
-   "m2t": null,
+   "m2t": 147,
    "p": 3414000,
    "lista": null,
    "venta": "directa",
@@ -499,7 +499,7 @@
    "pago": "Crédito o contado",
    "folio": "535714",
    "url": "https://www.bbvainmuebles.mx/inmuebles/ex-hacienda-santa-ines-nextlalpan-estado-de-mexico/",
-   "visto": "2026-12-08"
+   "visto": "2026-12-11"
   },
   {
    "id": "bbva-540947",
@@ -520,7 +520,7 @@
    "pago": "Contado",
    "folio": "540947",
    "url": "https://www.bbvainmuebles.mx/inmuebles/vasco-de-quiroga-gustavo-a-madero-ciudad-de-mexico/",
-   "visto": "2026-12-10"
+   "visto": "2026-12-11"
   },
   {
    "id": "bbva-537745",
@@ -583,7 +583,7 @@
    "pago": "Contado",
    "folio": "540594",
    "url": "https://www.bbvainmuebles.mx/inmuebles/conjunto-urbano-residencial-iztac-chalco-estado-de-mexico/",
-   "visto": "2026-12-08"
+   "visto": "2026-12-11"
   },
   {
    "id": "bbva-535166",
