@@ -1,5 +1,5 @@
 {
- "verificado": "2026-12-20",
+ "verificado": "2026-12-21",
  "fuentes": {
   "bbva": {
    "nombre": "BBVA Inmuebles",
@@ -288,7 +288,7 @@
    "edo": "Edomex",
    "r": 3,
    "b": 2.5,
-   "e": 1,
+   "e": 2,
    "m2c": 212.29,
    "m2t": 99.75,
    "p": 3593100,
@@ -415,7 +415,7 @@
    "pago": "Crédito o contado",
    "folio": "539605",
    "url": "https://www.bbvainmuebles.mx/inmuebles/jorge-jimenez-cantu-ixtapaluca-estado-de-mexico/",
-   "visto": "2026-12-19"
+   "visto": "2026-12-21"
   },
   {
    "id": "bbva-538109",
@@ -436,7 +436,7 @@
    "pago": "Crédito o contado",
    "folio": "538109",
    "url": "https://www.bbvainmuebles.mx/inmuebles/lomas-anahuac-huixquilucan-estado-de-mexico/",
-   "visto": "2026-12-20"
+   "visto": "2026-12-21"
   },
   {
    "id": "bbva-537424",
@@ -457,7 +457,7 @@
    "pago": "Crédito o contado",
    "folio": "537424",
    "url": "https://www.bbvainmuebles.mx/inmuebles/las-americas-ecatepec-de-morelos-estado-de-mexico/",
-   "visto": "2026-12-20"
+   "visto": "2026-12-21"
   },
   {
    "id": "bbva-535714",
@@ -478,7 +478,7 @@
    "pago": "Crédito o contado",
    "folio": "535714",
    "url": "https://www.bbvainmuebles.mx/inmuebles/ex-hacienda-santa-ines-nextlalpan-estado-de-mexico/",
-   "visto": "2026-12-19"
+   "visto": "2026-12-21"
   },
   {
    "id": "bbva-540947",
@@ -562,7 +562,7 @@
    "pago": "Contado",
    "folio": "540594",
    "url": "https://www.bbvainmuebles.mx/inmuebles/conjunto-urbano-residencial-iztac-chalco-estado-de-mexico/",
-   "visto": "2026-12-19"
+   "visto": "2026-12-21"
   },
   {
    "id": "bbva-535166",
@@ -625,7 +625,7 @@
    "pago": "Crédito o contado",
    "folio": "539984",
    "url": "https://www.bbvainmuebles.mx/inmuebles/san-francisco-coacalco-seccion-hacienda-coacalco-de-berriozabal-estado-de-mexico-2/",
-   "visto": "2026-12-19"
+   "visto": "2026-12-21"
   },
   {
    "id": "bbva-538091",
@@ -26751,6 +26751,94 @@
    "url": "https://www.inmueblesbanorte.com.mx/Inmuebles/#/detalle/1-030-64646",
    "nota": "Banorte la vende como cesión de derechos adjudicatarios. Banorte no publica el precio (en actualización); pídelo a su gerente inmobiliario.",
    "visto": "2026-10-20"
+  },
+  {
+   "id": "bancomext-A-07",
+   "src": "bancomext",
+   "tipo": "Departamento",
+   "colonia": "San Pedro de los Pinos",
+   "alc": "Benito Juárez",
+   "edo": "CDMX",
+   "r": null,
+   "b": null,
+   "e": null,
+   "m2c": 59.37,
+   "m2t": null,
+   "p": null,
+   "lista": null,
+   "venta": "directa",
+   "pos": null,
+   "pago": null,
+   "folio": "A-07",
+   "url": "https://www.bancomext.com/wp-content/uploads/2026/12/Catalogo-noviembre-2026_REORDENADO.pdf",
+   "nota": "Bancomext no publica el precio en su catálogo; se vende por oferta de compra.",
+   "visto": "2026-12-21"
+  },
+  {
+   "id": "bancomext-A-08",
+   "src": "bancomext",
+   "tipo": "Departamento",
+   "colonia": "Paseos de Taxqueña",
+   "alc": "Coyoacán",
+   "edo": "CDMX",
+   "r": null,
+   "b": null,
+   "e": null,
+   "m2c": 72.44,
+   "m2t": null,
+   "p": null,
+   "lista": null,
+   "venta": "directa",
+   "pos": null,
+   "pago": null,
+   "folio": "A-08",
+   "url": "https://www.bancomext.com/wp-content/uploads/2026/12/Catalogo-noviembre-2026_REORDENADO.pdf",
+   "nota": "Bancomext no publica el precio en su catálogo; se vende por oferta de compra.",
+   "visto": "2026-12-21"
+  },
+  {
+   "id": "bancomext-A-09",
+   "src": "bancomext",
+   "tipo": "Departamento",
+   "colonia": "Juventino Rosas",
+   "alc": "Iztacalco",
+   "edo": "CDMX",
+   "r": null,
+   "b": null,
+   "e": null,
+   "m2c": 31.71,
+   "m2t": null,
+   "p": null,
+   "lista": null,
+   "venta": "directa",
+   "pos": null,
+   "pago": null,
+   "folio": "A-09",
+   "url": "https://www.bancomext.com/wp-content/uploads/2026/12/Catalogo-noviembre-2026_REORDENADO.pdf",
+   "nota": "Bancomext no publica el precio en su catálogo; se vende por oferta de compra.",
+   "visto": "2026-12-21"
+  },
+  {
+   "id": "bancomext-A-10",
+   "src": "bancomext",
+   "tipo": "Casa",
+   "colonia": "Barrio Caltongo",
+   "alc": "Xochimilco",
+   "edo": "CDMX",
+   "r": null,
+   "b": null,
+   "e": null,
+   "m2c": 190.0,
+   "m2t": 90.0,
+   "p": null,
+   "lista": null,
+   "venta": "directa",
+   "pos": null,
+   "pago": null,
+   "folio": "A-10",
+   "url": "https://www.bancomext.com/wp-content/uploads/2026/12/Catalogo-noviembre-2026_REORDENADO.pdf",
+   "nota": "Bancomext no publica el precio en su catálogo; se vende por oferta de compra.",
+   "visto": "2026-12-21"
   }
  ]
 }
